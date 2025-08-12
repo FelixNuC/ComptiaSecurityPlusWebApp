@@ -1,0 +1,162 @@
+[
+  {
+    "id": 2001,
+    "testId": 2,
+    "domain": "Generico",
+    "question": "¿Cuál es el propósito principal de un IDS (Intrusion Detection System)?",
+    "answers": [
+      "Detectar y alertar sobre actividades maliciosas",
+      "Bloquear tráfico no autorizado",
+      "Analizar tráfico cifrado",
+      "Optimizar el rendimiento de la red"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Detectar y alertar sobre actividades maliciosas",
+    "completion": "pendiente",
+    "premium": true
+  },
+  {
+    "id": 2002,
+    "testId": 2,
+    "domain": "Generico",
+    "question": "¿Qué significa el principio de 'menor privilegio'?",
+    "answers": [
+      "Permitir a los usuarios todos los accesos posibles",
+      "Restringir a los usuarios solo lo necesario para su función",
+      "Dar acceso temporal ilimitado",
+      "Asignar privilegios según la antigüedad"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Restringir a los usuarios solo lo necesario para su función",
+    "completion": "pendiente",
+    "premium": true
+  },
+  {
+    "id": 2003,
+    "testId": 2,
+    "domain": "Generico",
+    "question": "¿Qué protocolo se utiliza para cifrar el correo electrónico de extremo a extremo?",
+    "answers": [
+      "HTTPS",
+      "S/MIME",
+      "IMAP",
+      "POP3"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "S/MIME",
+    "completion": "pendiente",
+    "premium": true
+  },
+  {
+    "id": 2004,
+    "testId": 2,
+    "domain": "Generico",
+    "question": "En una red, ¿qué hace un proxy inverso?",
+    "answers": [
+      "Protege servidores internos y distribuye tráfico",
+      "Oculta la identidad de los clientes",
+      "Cifra conexiones VPN",
+      "Controla acceso físico a servidores"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Protege servidores internos y distribuye tráfico",
+    "completion": "pendiente",
+    "premium": true
+  },
+  {
+    "id": 2005,
+    "testId": 2,
+    "domain": "Generico",
+    "question": "¿Qué ataque explota la inyección de código SQL en aplicaciones web?",
+    "answers": [
+      "Escaneo de puertos",
+      "SQL Injection",
+      "XSS (Cross-Site Scripting)",
+      "Man-in-the-Middle"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "SQL Injection",
+    "completion": "pendiente",
+    "premium": true
+  },
+  {
+    "id": 2006,
+    "testId": 2,
+    "domain": "Generico",
+    "question": "¿Qué representa el 'CIA Triad' en seguridad?",
+    "answers": [
+      "Confidencialidad, Integridad y Disponibilidad",
+      "Confianza, Integridad y Autenticación",
+      "Control, Integridad y Autorización",
+      "Confidencialidad, Identidad y Autenticación"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Confidencialidad, Integridad y Disponibilidad",
+    "completion": "pendiente",
+    "premium": true
+  },
+  {
+    "id": 2007,
+    "testId": 2,
+    "domain": "Generico",
+    "question": "¿Qué tipo de malware cifra los archivos del usuario y pide un rescate?",
+    "answers": [
+      "Spyware",
+      "Worm",
+      "Ransomware",
+      "Rootkit"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Ransomware",
+    "completion": "pendiente",
+    "premium": true
+  },
+  {
+    "id": 2008,
+    "testId": 2,
+    "domain": "Generico",
+    "question": "¿Qué protocolo seguro reemplaza a Telnet para la administración remota?",
+    "answers": [
+      "FTP",
+      "SSH",
+      "RDP",
+      "SNMPv3"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "SSH",
+    "completion": "pendiente",
+    "premium": true
+  },
+  {
+    "id": 2009,
+    "testId": 2,
+    "domain": "Generico",
+    "question": "¿Qué es un honeypot en ciberseguridad?",
+    "answers": [
+      "Un tipo de firewall avanzado",
+      "Un sistema señuelo para atraer atacantes",
+      "Un protocolo de cifrado de datos",
+      "Una técnica de backup"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Un sistema señuelo para atraer atacantes",
+    "completion": "pendiente",
+    "premium": true
+  },
+  {
+    "id": 2010,
+    "testId": 2,
+    "domain": "Generico",
+    "question": "¿Qué técnica de autenticación utiliza algo que sabes y algo que tienes?",
+    "answers": [
+      "Autenticación de dos factores (2FA)",
+      "Contraseñas largas",
+      "Biometría",
+      "Inicio de sesión único (SSO)"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Autenticación de dos factores (2FA)",
+    "completion": "pendiente",
+    "premium": true
+  }
+]

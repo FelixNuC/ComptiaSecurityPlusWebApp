@@ -1,0 +1,903 @@
+[
+  {
+    "id": 1,
+    "testId": 1,
+    "domain": "Generico",
+    "question": "¿Qué principio del modelo CIA garantiza que los datos solo sean accesibles por usuarios autorizados?",
+    "answers": [
+      "Integridad",
+      "Disponibilidad",
+      "Confidencialidad",
+      "Trazabilidad"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Confidencialidad",
+    "completion": "pendiente"
+  },
+  {
+    "id": 2,
+    "testId": 1,
+    "domain": "Generico",
+    "question": "¿Cuál es la principal ventaja de la autenticación multifactor (MFA)?",
+    "answers": [
+      "Reduce la necesidad de contraseñas",
+      "Mitiga accesos incluso si la contraseña se filtra",
+      "Evita totalmente el phishing",
+      "Acelera el inicio de sesión"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Mitiga accesos incluso si la contraseña se filtra",
+    "completion": "pendiente"
+  },
+  {
+    "id": 3,
+    "testId": 1,
+    "domain": "Generico",
+    "question": "¿Qué ataque busca agotar recursos de un servicio para dejarlo indisponible?",
+    "answers": [
+      "Phishing",
+      "DDoS",
+      "Ingeniería social",
+      "SQL Injection"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "DDoS",
+    "completion": "pendiente"
+  },
+  {
+    "id": 4,
+    "testId": 1,
+    "domain": "Generico",
+    "question": "¿Qué documento guía la actuación durante un incidente de seguridad?",
+    "answers": [
+      "DRP",
+      "BCP",
+      "IRP",
+      "SLA"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "IRP",
+    "completion": "pendiente"
+  },
+  {
+    "id": 5,
+    "testId": 1,
+    "domain": "Generico",
+    "question": "¿Qué control aplica directamente el principio de mínimo privilegio?",
+    "answers": [
+      "RBAC",
+      "DMZ",
+      "NAT",
+      "DNSSEC"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "RBAC",
+    "completion": "pendiente"
+  },
+  {
+    "id": 6,
+    "testId": 1,
+    "domain": "Generico",
+    "question": "¿Cuál es el objetivo principal de la segmentación de red?",
+    "answers": [
+      "Aumentar el ancho de banda",
+      "Limitar movimiento lateral y contener incidentes",
+      "Eliminar la necesidad de firewalls",
+      "Hacer el Wi‑Fi más rápido"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Limitar movimiento lateral y contener incidentes",
+    "completion": "pendiente"
+  },
+  {
+    "id": 7,
+    "testId": 1,
+    "domain": "Generico",
+    "question": "En SaaS, ¿qué suele seguir siendo responsabilidad del cliente?",
+    "answers": [
+      "Parchear el SO del servidor",
+      "Gestionar el hipervisor",
+      "Gestionar datos y accesos (IAM)",
+      "Seguridad física del CPD"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Gestionar datos y accesos (IAM)",
+    "completion": "pendiente"
+  },
+  {
+    "id": 8,
+    "testId": 1,
+    "domain": "Generico",
+    "question": "Un hash criptográfico seguro debe ser…",
+    "answers": [
+      "Reversible",
+      "Unidireccional y resistente a colisiones",
+      "Más largo que 256 bits",
+      "Secreto"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Unidireccional y resistente a colisiones",
+    "completion": "pendiente"
+  },
+  {
+    "id": 9,
+    "testId": 1,
+    "domain": "Generico",
+    "question": "¿Qué herramienta se usa típicamente para analizar tráfico de red en tiempo real?",
+    "answers": [
+      "Nmap",
+      "Wireshark",
+      "Nikto",
+      "Burp Suite"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Wireshark",
+    "completion": "pendiente"
+  },
+  {
+    "id": 10,
+    "testId": 1,
+    "domain": "Generico",
+    "question": "¿Qué métrica mide el tiempo medio hasta reconocer una alerta?",
+    "answers": [
+      "MTTR",
+      "MTBF",
+      "MTTA",
+      "ALE"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "MTTA",
+    "completion": "pendiente"
+  },
+  {
+    "id": 11,
+    "testId": 2,
+    "domain": "Dominio 1",
+    "question": "¿Qué diferencia principal hay entre virus y gusano?",
+    "answers": [
+      "El virus se propaga solo; el gusano necesita usuario",
+      "El gusano se propaga solo; el virus necesita interacción",
+      "Ambos necesitan interacción",
+      "Ninguno requiere vulnerabilidades"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "El gusano se propaga solo; el virus necesita interacción",
+    "completion": "pendiente"
+  },
+  {
+    "id": 12,
+    "testId": 2,
+    "domain": "Dominio 1",
+    "question": "¿Cuál es un indicador típico de ransomware?",
+    "answers": [
+      "Aumento del tiempo de ping",
+      "Extensiones de archivo inusuales y nota de rescate",
+      "CPU baja",
+      "Fallo de DNS"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Extensiones de archivo inusuales y nota de rescate",
+    "completion": "pendiente"
+  },
+  {
+    "id": 13,
+    "testId": 2,
+    "domain": "Dominio 1",
+    "question": "El envío de correos falsos que redirigen a sitios de robo de credenciales es…",
+    "answers": [
+      "Smishing",
+      "Vishing",
+      "Phishing",
+      "Whaling"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Phishing",
+    "completion": "pendiente"
+  },
+  {
+    "id": 14,
+    "testId": 2,
+    "domain": "Dominio 1",
+    "question": "¿Qué técnica envenena la caché para redirigir dominios?",
+    "answers": [
+      "ARP spoofing",
+      "DNS poisoning",
+      "Port scanning",
+      "SSL pinning"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "DNS poisoning",
+    "completion": "pendiente"
+  },
+  {
+    "id": 15,
+    "testId": 2,
+    "domain": "Dominio 1",
+    "question": "¿Qué ataque del lado del cliente inyecta scripts que se ejecutan en el navegador de la víctima?",
+    "answers": [
+      "CSRF",
+      "XSS",
+      "SQLi",
+      "LDAP injection"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "XSS",
+    "completion": "pendiente"
+  },
+  {
+    "id": 16,
+    "testId": 2,
+    "domain": "Dominio 1",
+    "question": "¿Qué herramienta es más adecuada para enumerar puertos y servicios?",
+    "answers": [
+      "Nmap",
+      "Wireshark",
+      "Nessus",
+      "Kali"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Nmap",
+    "completion": "pendiente"
+  },
+  {
+    "id": 17,
+    "testId": 2,
+    "domain": "Dominio 1",
+    "question": "Un atacante llama haciéndose pasar por TI para obtener tu contraseña. Esto es…",
+    "answers": [
+      "Tailgating",
+      "Pretexting",
+      "Dumpster diving",
+      "Shoulder surfing"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Pretexting",
+    "completion": "pendiente"
+  },
+  {
+    "id": 18,
+    "testId": 2,
+    "domain": "Dominio 1",
+    "question": "La técnica 'password spraying' consiste en…",
+    "answers": [
+      "Probar muchas contraseñas contra un usuario",
+      "Probar una contraseña común contra muchos usuarios",
+      "Adivinar patrones de teclado",
+      "Interceptar contraseñas en tránsito"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Probar una contraseña común contra muchos usuarios",
+    "completion": "pendiente"
+  },
+  {
+    "id": 19,
+    "testId": 2,
+    "domain": "Dominio 1",
+    "question": "¿Cuál es una mitigación efectiva para SQL Injection?",
+    "answers": [
+      "Ofuscar el código",
+      "Tokens CSRF",
+      "Consultas parametrizadas/ORM",
+      "Firmas digitales"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Consultas parametrizadas/ORM",
+    "completion": "pendiente"
+  },
+  {
+    "id": 20,
+    "testId": 2,
+    "domain": "Dominio 1",
+    "question": "¿Qué es un 'dropper' en el contexto de malware?",
+    "answers": [
+      "Un payload de ransomware",
+      "Un componente que descarga el malware real",
+      "Un exploit de kernel",
+      "Un rootkit para ocultación"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Un componente que descarga el malware real",
+    "completion": "pendiente"
+  },
+  {
+    "id": 21,
+    "testId": 3,
+    "domain": "Dominio 2",
+    "question": "¿Qué modelo prioriza la confidencialidad con reglas 'No Read Up' y 'No Write Down'?",
+    "answers": [
+      "Biba",
+      "Bell-LaPadula",
+      "Clark‑Wilson",
+      "DAC"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Bell-LaPadula",
+    "completion": "pendiente"
+  },
+  {
+    "id": 22,
+    "testId": 3,
+    "domain": "Dominio 2",
+    "question": "El principio de 'defensa en profundidad' implica…",
+    "answers": [
+      "Un control perfecto",
+      "Una sola capa fuerte",
+      "Múltiples controles en capas",
+      "Solo controles técnicos"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Múltiples controles en capas",
+    "completion": "pendiente"
+  },
+  {
+    "id": 23,
+    "testId": 3,
+    "domain": "Dominio 2",
+    "question": "En Zero Trust, la premisa principal es…",
+    "answers": [
+      "Confiar en la red interna",
+      "Confiar en dispositivos gestionados",
+      "No confiar por defecto; verificar siempre",
+      "Permitir todo y auditar"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "No confiar por defecto; verificar siempre",
+    "completion": "pendiente"
+  },
+  {
+    "id": 24,
+    "testId": 3,
+    "domain": "Dominio 2",
+    "question": "¿Qué control es típicamente administrativo?",
+    "answers": [
+      "Firewall perimetral",
+      "Política de contraseñas",
+      "EDR en endpoints",
+      "WAF"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Política de contraseñas",
+    "completion": "pendiente"
+  },
+  {
+    "id": 25,
+    "testId": 3,
+    "domain": "Dominio 2",
+    "question": "¿Qué componente de cloud limita el tráfico a nivel de instancia?",
+    "answers": [
+      "Security Group",
+      "NACL",
+      "VPC Peering",
+      "WAF"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Security Group",
+    "completion": "pendiente"
+  },
+  {
+    "id": 26,
+    "testId": 3,
+    "domain": "Dominio 2",
+    "question": "¿Qué control ayuda a proteger subredes públicas frente a tráfico malicioso de capa 7?",
+    "answers": [
+      "IPS",
+      "WAF",
+      "NAT",
+      "DNSSEC"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "WAF",
+    "completion": "pendiente"
+  },
+  {
+    "id": 27,
+    "testId": 3,
+    "domain": "Dominio 2",
+    "question": "¿Qué metodología ordena políticas→estándares→procedimientos→guías?",
+    "answers": [
+      "Gobernanza",
+      "Gestión de proyectos",
+      "DevOps",
+      "Kanban"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Gobernanza",
+    "completion": "pendiente"
+  },
+  {
+    "id": 28,
+    "testId": 3,
+    "domain": "Dominio 2",
+    "question": "¿Qué objetivo cubre principalmente un UPS en un CPD?",
+    "answers": [
+      "Confidencialidad",
+      "Integridad",
+      "Disponibilidad",
+      "Autenticidad"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Disponibilidad",
+    "completion": "pendiente"
+  },
+  {
+    "id": 29,
+    "testId": 3,
+    "domain": "Dominio 2",
+    "question": "Clark‑Wilson se centra en…",
+    "answers": [
+      "Etiquetas de seguridad",
+      "Transacciones bien formadas y separación de funciones",
+      "Flujos obligatorios",
+      "Integridad a través de 'no read down'"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Transacciones bien formadas y separación de funciones",
+    "completion": "pendiente"
+  },
+  {
+    "id": 30,
+    "testId": 3,
+    "domain": "Dominio 2",
+    "question": "En MAC, los permisos dependen de…",
+    "answers": [
+      "Propietario del recurso",
+      "Etiquetas/niveles definidos por la organización",
+      "Rol del usuario",
+      "Herencia del sistema de archivos"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Etiquetas/niveles definidos por la organización",
+    "completion": "pendiente"
+  },
+  {
+    "id": 31,
+    "testId": 4,
+    "domain": "Dominio 3",
+    "question": "¿Qué algoritmo simétrico moderno se recomienda para cifrado a nivel de aplicación?",
+    "answers": [
+      "DES‑CBC",
+      "AES‑GCM",
+      "RC4",
+      "MD5"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "AES‑GCM",
+    "completion": "pendiente"
+  },
+  {
+    "id": 32,
+    "testId": 4,
+    "domain": "Dominio 3",
+    "question": "¿Qué versión de TLS se considera segura hoy en día?",
+    "answers": [
+      "TLS 1.0",
+      "TLS 1.1",
+      "TLS 1.2/1.3",
+      "SSL 3.0"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "TLS 1.2/1.3",
+    "completion": "pendiente"
+  },
+  {
+    "id": 33,
+    "testId": 4,
+    "domain": "Dominio 3",
+    "question": "La propiedad 'Perfect Forward Secrecy' se habilita con…",
+    "answers": [
+      "RSA estático",
+      "ECDHE/DHE",
+      "PSK sin intercambio",
+      "TLS session resumption"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "ECDHE/DHE",
+    "completion": "pendiente"
+  },
+  {
+    "id": 34,
+    "testId": 4,
+    "domain": "Dominio 3",
+    "question": "¿Qué control aplica 'allow‑listing' de aplicaciones en endpoints?",
+    "answers": [
+      "EDR",
+      "AppLocker/WDAC",
+      "NAC",
+      "CASB"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "AppLocker/WDAC",
+    "completion": "pendiente"
+  },
+  {
+    "id": 35,
+    "testId": 4,
+    "domain": "Dominio 3",
+    "question": "802.1X se usa para…",
+    "answers": [
+      "Cifrar Wi‑Fi doméstico",
+      "Autenticar dispositivos en el acceso a red",
+      "Segmentar VLANs",
+      "Monitorizar DNS"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Autenticar dispositivos en el acceso a red",
+    "completion": "pendiente"
+  },
+  {
+    "id": 36,
+    "testId": 4,
+    "domain": "Dominio 3",
+    "question": "¿Qué es una 'baseline' de hardening?",
+    "answers": [
+      "Una copia de seguridad",
+      "Un conjunto de configuraciones seguras de referencia",
+      "Una política de movilidad",
+      "Un script de despliegue"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Un conjunto de configuraciones seguras de referencia",
+    "completion": "pendiente"
+  },
+  {
+    "id": 37,
+    "testId": 4,
+    "domain": "Dominio 3",
+    "question": "En WPA3‑Enterprise, ¿qué método de autenticación es más robusto?",
+    "answers": [
+      "PSK",
+      "EAP‑TLS con certificados",
+      "WEP",
+      "EAP‑MD5"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "EAP‑TLS con certificados",
+    "completion": "pendiente"
+  },
+  {
+    "id": 38,
+    "testId": 4,
+    "domain": "Dominio 3",
+    "question": "Para proteger API frente a abuso y bots a nivel de aplicación, usarías…",
+    "answers": [
+      "IPS de red",
+      "WAF + rate limiting",
+      "SNMPv2c",
+      "ARP inspection"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "WAF + rate limiting",
+    "completion": "pendiente"
+  },
+  {
+    "id": 39,
+    "testId": 4,
+    "domain": "Dominio 3",
+    "question": "¿Qué práctica es esencial en gestión de secretos?",
+    "answers": [
+      "Guardarlos en variables de entorno sin rotación",
+      "Comitearlos en Git privado",
+      "Usar Secret Manager/KMS y rotación",
+      "Enviar por email cifrado PGP"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Usar Secret Manager/KMS y rotación",
+    "completion": "pendiente"
+  },
+  {
+    "id": 40,
+    "testId": 4,
+    "domain": "Dominio 3",
+    "question": "¿Qué control limita el acceso a puertos USB en endpoints?",
+    "answers": [
+      "DLP/Device Control",
+      "DHCP Snooping",
+      "Port Mirroring",
+      "Syslog"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "DLP/Device Control",
+    "completion": "pendiente"
+  },
+  {
+    "id": 41,
+    "testId": 5,
+    "domain": "Dominio 4",
+    "question": "¿Qué sistema centraliza y correlaciona eventos de múltiples fuentes?",
+    "answers": [
+      "IDS",
+      "SIEM",
+      "SOAR",
+      "EDR"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "SIEM",
+    "completion": "pendiente"
+  },
+  {
+    "id": 42,
+    "testId": 5,
+    "domain": "Dominio 4",
+    "question": "En el ciclo de respuesta a incidentes, ¿qué viene después de la contención?",
+    "answers": [
+      "Identificación",
+      "Erradicación",
+      "Lecciones aprendidas",
+      "Preparación"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Erradicación",
+    "completion": "pendiente"
+  },
+  {
+    "id": 43,
+    "testId": 5,
+    "domain": "Dominio 4",
+    "question": "¿Qué métrica describe el tiempo medio de recuperación de un servicio?",
+    "answers": [
+      "MTTR",
+      "MTTA",
+      "RPO",
+      "ALE"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "MTTR",
+    "completion": "pendiente"
+  },
+  {
+    "id": 44,
+    "testId": 5,
+    "domain": "Dominio 4",
+    "question": "¿Qué práctica ayuda a detectar comportamiento anómalo de usuarios?",
+    "answers": [
+      "UEBA",
+      "NAT",
+      "VLAN hopping",
+      "Port security"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "UEBA",
+    "completion": "pendiente"
+  },
+  {
+    "id": 45,
+    "testId": 5,
+    "domain": "Dominio 4",
+    "question": "La 'cadena de custodia' es crítica para…",
+    "answers": [
+      "Parcheo de servidores",
+      "Legalidad y validez de evidencias forenses",
+      "Gestión de identidades",
+      "Balanceo de carga"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Legalidad y validez de evidencias forenses",
+    "completion": "pendiente"
+  },
+  {
+    "id": 46,
+    "testId": 5,
+    "domain": "Dominio 4",
+    "question": "¿Qué control reduce la probabilidad de 'movement lateral' tras un compromiso?",
+    "answers": [
+      "NAT",
+      "Microsegmentación",
+      "Proxy web",
+      "SMTP relay"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Microsegmentación",
+    "completion": "pendiente"
+  },
+  {
+    "id": 47,
+    "testId": 5,
+    "domain": "Dominio 4",
+    "question": "SOAR se utiliza principalmente para…",
+    "answers": [
+      "Automatizar respuestas y orquestación de seguridad",
+      "Escanear vulnerabilidades",
+      "Cifrar discos",
+      "Autenticar usuarios"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Automatizar respuestas y orquestación de seguridad",
+    "completion": "pendiente"
+  },
+  {
+    "id": 48,
+    "testId": 5,
+    "domain": "Dominio 4",
+    "question": "Un aumento brusco de tráfico saliente a un país inusual puede indicar…",
+    "answers": [
+      "Normalidad",
+      "Exfiltración de datos",
+      "Fallo de DNS",
+      "Mala calidad de servicio"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Exfiltración de datos",
+    "completion": "pendiente"
+  },
+  {
+    "id": 49,
+    "testId": 5,
+    "domain": "Dominio 4",
+    "question": "¿Qué documento define cómo mantener funciones críticas durante una interrupción prolongada?",
+    "answers": [
+      "IRP",
+      "BCP",
+      "SLA",
+      "Pentest report"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "BCP",
+    "completion": "pendiente"
+  },
+  {
+    "id": 50,
+    "testId": 5,
+    "domain": "Dominio 4",
+    "question": "¿Qué técnica ayuda a reconstruir la línea temporal de un incidente?",
+    "answers": [
+      "Hash cracking",
+      "Timeline forense",
+      "Pivoting",
+      "ARP spoofing"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Timeline forense",
+    "completion": "pendiente"
+  },
+  {
+    "id": 51,
+    "testId": 6,
+    "domain": "Dominio 5",
+    "question": "En gestión de riesgos, ¿qué significa 'mitigar'?",
+    "answers": [
+      "Aceptar el riesgo tal cual",
+      "Transferir el riesgo a un tercero",
+      "Reducir probabilidad/impacto con controles",
+      "Evitar completamente el riesgo"
+    ],
+    "correctIndex": 2,
+    "correctAnswer": "Reducir probabilidad/impacto con controles",
+    "completion": "pendiente"
+  },
+  {
+    "id": 52,
+    "testId": 6,
+    "domain": "Dominio 5",
+    "question": "¿Qué estándar es un sistema de gestión de seguridad de la información certificable?",
+    "answers": [
+      "ISO/IEC 27001",
+      "NIST SP 800‑53",
+      "CIS Controls",
+      "MITRE ATT&CK"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "ISO/IEC 27001",
+    "completion": "pendiente"
+  },
+  {
+    "id": 53,
+    "testId": 6,
+    "domain": "Dominio 5",
+    "question": "En análisis cuantitativo, ¿qué representa ALE?",
+    "answers": [
+      "Annual Loss Expectancy",
+      "Average Log Events",
+      "Alert Level Estimate",
+      "Asset Loss Exposure"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "Annual Loss Expectancy",
+    "completion": "pendiente"
+  },
+  {
+    "id": 54,
+    "testId": 6,
+    "domain": "Dominio 5",
+    "question": "¿Cuál es un ejemplo de control compensatorio?",
+    "answers": [
+      "WAF adicional cuando no puedes parchear",
+      "Eliminar el activo",
+      "Aceptar el riesgo",
+      "Desconectar internet permanente"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "WAF adicional cuando no puedes parchear",
+    "completion": "pendiente"
+  },
+  {
+    "id": 55,
+    "testId": 6,
+    "domain": "Dominio 5",
+    "question": "¿Qué rol típicamente aprueba políticas y asigna recursos de seguridad?",
+    "answers": [
+      "CISO/Alta dirección",
+      "Analista SOC",
+      "Desarrollador",
+      "Técnico de soporte"
+    ],
+    "correctIndex": 0,
+    "correctAnswer": "CISO/Alta dirección",
+    "completion": "pendiente"
+  },
+  {
+    "id": 56,
+    "testId": 6,
+    "domain": "Dominio 5",
+    "question": "GDPR exige…",
+    "answers": [
+      "Guardar todos los datos para siempre",
+      "Minimización y base legal para el tratamiento",
+      "Uso libre de datos personales anonimizados reversibles",
+      "Transferir datos fuera de la UE sin restricciones"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Minimización y base legal para el tratamiento",
+    "completion": "pendiente"
+  },
+  {
+    "id": 57,
+    "testId": 6,
+    "domain": "Dominio 5",
+    "question": "¿Cuál es el orden típico: políticas → …?",
+    "answers": [
+      "Procedimientos → estándares → guías",
+      "Estándares → procedimientos → guías",
+      "Guías → estándares → procedimientos",
+      "Procesos → políticas → guías"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Estándares → procedimientos → guías",
+    "completion": "pendiente"
+  },
+  {
+    "id": 58,
+    "testId": 6,
+    "domain": "Dominio 5",
+    "question": "¿Qué es 'separación de funciones' (SoD)?",
+    "answers": [
+      "Un usuario tiene todos los privilegios",
+      "Dividir tareas críticas entre roles para reducir riesgo de fraude/error",
+      "Auditar solo a directivos",
+      "Usar 2FA"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Dividir tareas críticas entre roles para reducir riesgo de fraude/error",
+    "completion": "pendiente"
+  },
+  {
+    "id": 59,
+    "testId": 6,
+    "domain": "Dominio 5",
+    "question": "Un 'risk register' sirve para…",
+    "answers": [
+      "Inventariar activos",
+      "Llevar el seguimiento de riesgos, dueños y planes",
+      "Registrar logs de red",
+      "Listar vulnerabilidades de parches"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Llevar el seguimiento de riesgos, dueños y planes",
+    "completion": "pendiente"
+  },
+  {
+    "id": 60,
+    "testId": 6,
+    "domain": "Dominio 5",
+    "question": "¿Qué actividad asegura que las políticas se aplican y son efectivas?",
+    "answers": [
+      "Pentesting",
+      "Auditoría",
+      "Hardening",
+      "Backup"
+    ],
+    "correctIndex": 1,
+    "correctAnswer": "Auditoría",
+    "completion": "pendiente"
+  }
+  
+]

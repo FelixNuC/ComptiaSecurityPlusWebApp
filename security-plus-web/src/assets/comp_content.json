@@ -1,0 +1,525 @@
+[
+  {
+    "title": "Conceptos Generales de seguridad",
+    "content": [
+      {
+        "title": "Fundamentos de ciberseguridad",
+        "content": [
+          {
+            "title": "¿Qué es la ciberseguridad?",
+            "content": "La ciberseguridad es el conjunto de prácticas, tecnologías y procesos diseñados para proteger sistemas informáticos,redes, dispositivos y datos frente a ataques, daños o accesos no autorizados. Su objetivo no es solo evitar ataques, sino también detectar y responder eficazmente ante ellos para minimizar su impacto."
+          },
+          {
+            "title": "¿Por qué es importante?",
+            "content": "Vivimos en una era digital donde gran parte de nuestra vida personal y profesional depende de la tecnología. Desde nuestras cuentas bancarias hasta nuestros historiales médicos están almacenados digitalmente. Una brecha de seguridad no solo puede suponer la pérdida de datos, sino también dañar la reputación de una empresa, paralizar servicios críticos o dejar expuestos datos sensibles de miles de personas."
+          },
+          {
+            "title": "Los tres pilares: Confidencialidad, Integridad y Disponibilidad (CIA)",
+            "content": "Toda estrategia de ciberseguridad se basa en el modelo CIA: la confidencialidad garantiza que solo las personas autorizadas acceden a la información; la integridad asegura que los datos no se alteran de forma no autorizada; y la disponibilidad implica que los sistemas y la información están accesibles cuando se necesitan. Comprometer uno de estos tres elementos puede poner en riesgo toda la operación."
+          },
+          {
+            "title": "Tipos de amenazas comunes",
+            "content": "Entre las amenazas más habituales se encuentran los virus y malware, el phishing (engaños por correo), los ataques de denegación de servicio (DDoS), el ransomware (secuestro de datos a cambio de dinero) y los accesos no autorizados. Muchas de estas amenazas explotan errores humanos o fallos de configuración, por lo que la formación y la prevención son claves."
+          },
+          {
+            "title": "Quién protege y quién ataca",
+            "content": "Los atacantes pueden ser ciberdelincuentes con motivaciones económicas, activistas (hacktivistas), gobiernos, empleados descontentos o simplemente curiosos con habilidades técnicas. Frente a ellos están los profesionales de ciberseguridad: analistas, ingenieros, auditores, administradores de sistemas y usuarios formados que aplican medidas de defensa y respuesta."
+          },
+          {
+            "title": "Seguridad como proceso, no como producto",
+            "content": "La ciberseguridad no se resuelve instalando un único software. Requiere un enfoque continuo: actualización de sistemas, detección de vulnerabilidades, formación del personal, respuesta a incidentes y una cultura de seguridad dentro de la organización. En este sentido, es más una mentalidad que una herramienta."
+          }
+        ]
+      },
+      {
+        "title": "Tipos de controles",
+        "content": [
+          {
+            "title": "¿Qué son los controles de seguridad?",
+            "content": "Los controles de seguridad son medidas diseñadas para reducir los riesgos de seguridad a un nivel aceptable. Su función es proteger los activos frente a amenazas y vulnerabilidades. Un buen sistema de ciberseguridad implementa múltiples controles en distintas capas, formando una defensa en profundidad."
+          },
+          {
+            "title": "Controles administrativos",
+            "content": "Estos controles están relacionados con la gestión y las políticas organizativas. Incluyen la elaboración de normativas internas, la formación de los empleados, la definición de roles y responsabilidades, y la gestión de riesgos. Por ejemplo, establecer una política de uso aceptable de los recursos tecnológicos es un control administrativo."
+          },
+          {
+            "title": "Controles técnicos",
+            "content": "También conocidos como controles lógicos, se aplican mediante software o hardware. Incluyen firewalls, antivirus, sistemas de detección de intrusiones (IDS), autenticación multifactor (MFA) o el cifrado de datos. Suelen ser la primera línea de defensa contra ataques externos."
+          },
+          {
+            "title": "Controles físicos",
+            "content": "Estos controles protegen el acceso físico a los recursos. Ejemplos comunes son las cerraduras, los controles biométricos, las tarjetas de identificación, los sistemas de videovigilancia o incluso los guardias de seguridad. Son fundamentales para evitar accesos no autorizados a centros de datos u oficinas."
+          },
+          {
+            "title": "Clasificación según su función",
+            "content": "Además del tipo, los controles se clasifican por su propósito:\n\n- **Preventivos**: buscan evitar que ocurra un incidente (ej. firewall, formación al personal).\n- **Detectivos**: permiten identificar que algo ha ocurrido (ej. sistema de logs, sensores de movimiento).\n- **Correctivos**: se activan tras un incidente para mitigar el daño (ej. restaurar una copia de seguridad).\n- **Disuasorios**: buscan desincentivar un ataque (ej. carteles de videovigilancia, multas).\n- **Compensatorios**: sustituyen o refuerzan otros controles cuando no se pueden aplicar directamente."
+          },
+          {
+            "title": "Importancia de la combinación de controles",
+            "content": "Un solo tipo de control no es suficiente para proteger un entorno digital complejo. Las organizaciones deben combinar controles administrativos, técnicos y físicos, y diseñarlos de manera que se refuercen mutuamente. Esta estrategia, conocida como defensa en profundidad, es clave para resistir ataques sofisticados."
+          }
+        ]
+      },
+      {
+        "title": "Modelos de seguridad",
+        "content": [
+          {
+            "title": "¿Qué es un modelo de seguridad?",
+            "content": "Un modelo de seguridad es un marco teórico que define cómo proteger la información y controlar el acceso a los recursos dentro de un sistema. Estos modelos ayudan a diseñar arquitecturas seguras que garanticen los principios de confidencialidad, integridad y disponibilidad. No todos se aplican igual: algunos son más útiles en entornos militares, otros en empresas o sistemas operativos."
+          },
+          {
+            "title": "Modelo Bell-LaPadula (confidencialidad)",
+            "content": "Diseñado para entornos militares, este modelo se enfoca en proteger la confidencialidad de la información. Define dos reglas clave:\n\n- *No leer hacia arriba (No Read Up)*: un usuario no puede leer información de un nivel superior al suyo.\n- *No escribir hacia abajo (No Write Down)*: un usuario no puede escribir datos en niveles inferiores.\n\nEsto evita que información clasificada se filtre a usuarios no autorizados."
+          },
+          {
+            "title": "Modelo Biba (integridad)",
+            "content": "El modelo Biba prioriza la integridad de los datos, es decir, que la información no sea modificada de forma no autorizada. Sus reglas son opuestas a las de Bell-LaPadula:\n\n- *No leer hacia abajo (No Read Down)*: evita que datos de baja integridad contaminen los de alta.\n- *No escribir hacia arriba (No Write Up)*: impide que un usuario de nivel bajo escriba en información de nivel alto.\n\nSe usa en sistemas donde la precisión de los datos es crítica, como en entornos financieros o industriales."
+          },
+          {
+            "title": "Modelo Clark-Wilson (transacciones seguras)",
+            "content": "Este modelo está centrado en mantener la integridad mediante el control de procesos. Obliga a que las modificaciones a los datos se realicen solo a través de transacciones autorizadas (programas validados), y con separación de funciones (una persona no puede tener control total). Es útil en sistemas contables, donde cada operación debe estar auditada."
+          },
+          {
+            "title": "Modelo de acceso discrecional (DAC)",
+            "content": "En el DAC (Discretionary Access Control), el propietario de un recurso decide quién tiene acceso a él. Por ejemplo, un usuario en Windows puede decidir qué carpetas comparte y con quién. Es flexible, pero puede ser más vulnerable si los usuarios no gestionan bien los permisos."
+          },
+          {
+            "title": "Modelo de acceso obligatorio (MAC)",
+            "content": "El MAC (Mandatory Access Control) impone reglas estrictas de acceso según etiquetas de seguridad definidas por la organización, no por los usuarios. Es habitual en entornos militares o gubernamentales, donde los datos están clasificados por niveles y el acceso depende del nivel de autorización del usuario."
+          },
+          {
+            "title": "Modelo RBAC (control basado en roles)",
+            "content": "En el modelo RBAC (Role-Based Access Control), los permisos se asignan en función del rol que desempeña el usuario (por ejemplo, administrador, contable o técnico). Es muy usado en empresas, ya que facilita la gestión de permisos sin necesidad de asignarlos manualmente a cada usuario individual."
+          }
+        ]
+      },
+      {
+        "title": "Conceptos básicos de seguridad",
+        "content": [
+          {
+            "title": "Activo",
+            "content": "Un activo es cualquier cosa que tenga valor para una organización y que deba ser protegida. Puede ser un dato (como un informe financiero), un dispositivo (un portátil), una persona (empleados) o una función (la reputación de la empresa). Proteger los activos es el objetivo final de la ciberseguridad."
+          },
+          {
+            "title": "Amenaza",
+            "content": "Una amenaza es cualquier circunstancia o evento con el potencial de causar daño a un activo. Puede ser una persona maliciosa, un error humano, un desastre natural o incluso un fallo técnico. Las amenazas no siempre se materializan, pero siempre deben tenerse en cuenta."
+          },
+          {
+            "title": "Vulnerabilidad",
+            "content": "Una vulnerabilidad es una debilidad o fallo en un sistema que puede ser explotado por una amenaza. Por ejemplo, una contraseña débil, un sistema desactualizado o una mala configuración de red. Las vulnerabilidades son puntos de entrada para los atacantes."
+          },
+          {
+            "title": "Riesgo",
+            "content": "El riesgo es la combinación de una amenaza explotando una vulnerabilidad y el impacto que eso tendría sobre un activo. En otras palabras: si hay una vulnerabilidad abierta y existe una amenaza que puede aprovecharla, hay riesgo. El riesgo se puede reducir aplicando controles de seguridad."
+          },
+          {
+            "title": "Ataque",
+            "content": "Un ataque es la acción real que ejecuta una amenaza para comprometer un activo. Puede ser digital (como un ataque de phishing), físico (robo de un dispositivo) o incluso social (engaño al personal para obtener acceso)."
+          },
+          {
+            "title": "Modelo CIA: Confidencialidad, Integridad y Disponibilidad",
+            "content": "Estos tres principios son la base de toda estrategia de ciberseguridad:\n\n- **Confidencialidad**: proteger la información para que solo sea accesible por quien debe.\n- **Integridad**: asegurarse de que la información no se altera sin autorización.\n- **Disponibilidad**: garantizar que la información y los sistemas están accesibles cuando se necesiten."
+          },
+          {
+            "title": "Control de seguridad",
+            "content": "Un control es una medida implementada para reducir el riesgo. Pueden ser técnicos (como un firewall), administrativos (como una política de contraseñas) o físicos (como una cerradura en una sala de servidores)."
+          },
+          {
+            "title": "Tipos de seguridad",
+            "content": "La seguridad puede aplicarse en distintos niveles:\n\n- **Seguridad física**: protege el acceso físico a las instalaciones.\n- **Seguridad de red**: protege el tráfico y las conexiones.\n- **Seguridad de sistemas**: protege servidores, PCs, móviles, etc.\n- **Seguridad de aplicaciones**: protege el software que usamos.\n- **Seguridad de la información**: protege los datos independientemente del medio donde estén.\n- **Seguridad en la nube**: protege servicios y datos en entornos cloud.\n- **Seguridad personal**: protege la privacidad, identidad y comportamiento del usuario."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Amenazas, vulnerabilidades y mitigaciones",
+    "content": [
+      { "title": "Tipos de ataques", "content": [
+    {
+      "title": "Ataques de malware",
+      "content": "El malware (software malicioso) es cualquier programa diseñado para dañar, interrumpir o robar información de un sistema. Entre sus variantes se encuentran virus, gusanos, troyanos, spyware, adware y ransomware. Estos programas suelen llegar a través de correos maliciosos, sitios web comprometidos o dispositivos USB infectados."
+    },
+    {
+      "title": "Phishing",
+      "content": "El phishing es una técnica de ingeniería social que busca engañar a los usuarios para que revelen información confidencial, como contraseñas o datos bancarios. Generalmente se presenta en forma de correos electrónicos que aparentan ser legítimos (de bancos, empresas, etc.), pero redirigen a sitios falsos diseñados para capturar credenciales."
+    },
+    {
+      "title": "Ataques de denegación de servicio (DoS y DDoS)",
+      "content": "Estos ataques consisten en saturar un sistema, red o servicio con tráfico malicioso hasta hacerlo inoperativo. Un ataque DoS es realizado por un solo origen, mientras que un DDoS (Distributed Denial of Service) proviene de múltiples equipos zombis (botnet), haciendo que sea más difícil de mitigar."
+    },
+    {
+      "title": "Ransomware",
+      "content": "Este tipo de malware cifra los archivos del sistema de la víctima y exige un rescate económico para restaurar el acceso. Es uno de los ataques más destructivos, especialmente en organizaciones que no cuentan con copias de seguridad actualizadas. Algunas variantes también roban información antes de cifrarla, para presionar a la víctima con filtraciones."
+    },
+    {
+      "title": "Ataques de fuerza bruta y diccionario",
+      "content": "Se trata de intentos sistemáticos de adivinar contraseñas probando combinaciones (fuerza bruta) o usando listas de contraseñas comunes (ataque de diccionario). Aunque son fáciles de detectar si se monitoriza adecuadamente, siguen siendo eficaces contra cuentas mal protegidas o con contraseñas débiles."
+    },
+    {
+      "title": "Exploits de vulnerabilidades",
+      "content": "Un exploit es un fragmento de código o técnica que aprovecha una vulnerabilidad en un sistema. Puede permitir ejecutar comandos arbitrarios, escalar privilegios, o acceder a datos sensibles. Los exploits pueden ser públicos (conocidos) o 0-day (no conocidos por el fabricante aún)."
+    },
+    {
+      "title": "Ataques de ingeniería social",
+      "content": "Más allá de lo técnico, muchos ataques comienzan con el engaño de personas. La ingeniería social utiliza la manipulación psicológica para que las víctimas entreguen voluntariamente datos, realicen acciones inseguras o instalen software malicioso. Puede incluir llamadas telefónicas, visitas físicas o interacciones por mensajería."
+    },
+    {
+      "title": "Ataques internos (insiders)",
+      "content": "A veces el peligro viene desde dentro. Los empleados, exempleados o colaboradores con acceso legítimo a los sistemas pueden robar información, sabotear sistemas o filtrar datos por venganza, beneficio personal o negligencia. Estos ataques son difíciles de detectar si no se tienen sistemas de auditoría interna adecuados."
+    }
+  ] },
+      { "title": "Vulnerabilidades comunes",   "content": [
+    {
+      "title": "¿Qué es una vulnerabilidad?",
+      "content": "Una vulnerabilidad es una debilidad en un sistema, software, dispositivo o proceso que puede ser explotada por una amenaza para causar un daño. No todas las vulnerabilidades llevan a un ataque, pero todas representan una puerta potencial que, si no se cierra, puede poner en riesgo la seguridad de la información o la disponibilidad del servicio."
+    },
+    {
+      "title": "Software desactualizado",
+      "content": "Los sistemas operativos, navegadores, frameworks y demás componentes tecnológicos requieren actualizaciones constantes. Muchas de estas actualizaciones corrigen fallos de seguridad. Si no se aplican a tiempo, las vulnerabilidades conocidas quedan expuestas, permitiendo que atacantes las exploten fácilmente."
+    },
+    {
+      "title": "Configuraciones inseguras",
+      "content": "Sistemas mal configurados son un objetivo habitual. Por ejemplo: servidores que permiten conexiones anónimas, puertos abiertos innecesarios, bases de datos expuestas sin autenticación o firewalls mal definidos. Muchas veces estas configuraciones por defecto no están pensadas para producción y deben ser revisadas."
+    },
+    {
+      "title": "Contraseñas débiles o reutilizadas",
+      "content": "Usar contraseñas cortas, previsibles o repetidas entre diferentes servicios es uno de los errores más comunes y peligrosos. También lo es no activar mecanismos de protección como la autenticación multifactor (MFA). Esto facilita ataques por fuerza bruta, relleno de credenciales y accesos no autorizados."
+    },
+    {
+      "title": "Falta de control de acceso",
+      "content": "Permitir que cualquier usuario tenga más privilegios de los necesarios aumenta el riesgo. Esto se conoce como ruptura del principio de menor privilegio. Una cuenta de usuario normal no debería poder acceder a funciones administrativas ni modificar configuraciones críticas."
+    },
+    {
+      "title": "Exposición de información sensible",
+      "content": "A veces, por descuido o desconocimiento, se deja accesible información crítica: archivos de configuración con contraseñas en texto plano, backups públicos, rutas internas en mensajes de error, claves API embebidas en el frontend, etc. Todo esto puede ser utilizado por un atacante para preparar un ataque más sofisticado."
+    },
+    {
+      "title": "Falta de validación de entradas",
+      "content": "Muchos ataques, como inyecciones SQL o XSS (cross-site scripting), aprovechan que las aplicaciones web no validan ni filtran correctamente los datos introducidos por los usuarios. Toda entrada debería ser tratada como potencialmente maliciosa hasta que se demuestre lo contrario."
+    },
+    {
+      "title": "Uso de componentes con vulnerabilidades conocidas",
+      "content": "Muchas aplicaciones modernas utilizan librerías, paquetes de terceros o imágenes Docker que pueden contener fallos de seguridad. Si no se revisan y actualizan con frecuencia, esas dependencias se convierten en el eslabón más débil del sistema."
+    }
+  ] },
+      { "title": "Técnicas de mitigación",
+	    "content": [
+    {
+      "title": "Actualización y parcheo regular",
+      "content": "Mantener sistemas operativos, aplicaciones y dispositivos actualizados es una de las formas más efectivas de mitigar vulnerabilidades. Los parches de seguridad corrigen fallos conocidos que podrían ser explotados por atacantes. Automatizar el parcheo o aplicar políticas de actualización programadas reduce el tiempo de exposición."
+    },
+    {
+      "title": "Autenticación fuerte y multifactor (MFA)",
+      "content": "Reforzar los mecanismos de acceso mediante contraseñas robustas y autenticación multifactor (por ejemplo, un código en el móvil además de la contraseña) es esencial. Esto mitiga ataques de fuerza bruta, relleno de credenciales y accesos indebidos incluso si la contraseña ha sido comprometida."
+    },
+    {
+      "title": "Principio de mínimo privilegio",
+      "content": "Consiste en otorgar a cada usuario o proceso solo los permisos estrictamente necesarios para realizar su tarea. Esto limita el daño potencial si una cuenta se ve comprometida. También incluye segmentar roles administrativos y restringir el uso de cuentas con permisos elevados."
+    },
+    {
+      "title": "Seguridad por capas (defensa en profundidad)",
+      "content": "La defensa en profundidad combina múltiples medidas de protección en distintos niveles: firewalls perimetrales, antivirus locales, segmentación de red, políticas de acceso, monitoreo, etc. De esta forma, si una capa falla, las otras siguen ofreciendo resistencia."
+    },
+    {
+      "title": "Monitoreo y análisis de logs",
+      "content": "Implementar sistemas de detección de intrusiones (IDS), SIEMs (Security Information and Event Management) o incluso revisiones manuales de logs permite detectar comportamientos anómalos o ataques en curso. Mitiga el daño al permitir una respuesta más rápida."
+    },
+    {
+      "title": "Cifrado de datos",
+      "content": "El cifrado asegura que incluso si la información es robada, no pueda ser leída sin la clave adecuada. Se debe aplicar tanto al almacenamiento (discos, bases de datos) como a la transmisión (HTTPS, VPNs). El cifrado reduce el impacto de una fuga de datos."
+    },
+    {
+      "title": "Copias de seguridad (backups)",
+      "content": "Las copias de seguridad periódicas permiten restaurar sistemas en caso de incidentes graves como ransomware, fallos de hardware o sabotaje. Para que sean eficaces, deben probarse regularmente, estar almacenadas en lugares seguros y estar protegidas del acceso no autorizado."
+    },
+    {
+      "title": "Formación y concienciación del personal",
+      "content": "La mayoría de los ataques exitosos tienen algún componente humano: phishing, ingeniería social, errores de configuración... Capacitar a los usuarios sobre buenas prácticas de seguridad, reconocer correos sospechosos o seguir políticas internas es clave para reducir la superficie de ataque."
+    },
+    {
+      "title": "Segmentación de red y control de accesos",
+      "content": "Dividir la red en zonas (por ejemplo, separar servidores críticos de usuarios finales) limita el movimiento lateral de un atacante dentro del sistema. Además, aplicar reglas estrictas de control de accesos impide que usuarios o servicios accedan a recursos que no necesitan."
+    }
+  ]
+	  },
+      { "title": "Herramientas de escaneo y análisis", "content": [
+    {
+      "title": "¿Qué son las herramientas de escaneo?",
+      "content": "Son utilidades diseñadas para inspeccionar redes, sistemas y aplicaciones en busca de vulnerabilidades, configuraciones incorrectas o comportamientos sospechosos. Su función principal es permitir una auditoría proactiva del entorno antes de que un atacante lo haga. También ayudan en tareas de cumplimiento normativo, hardening y respuesta ante incidentes."
+    },
+    {
+      "title": "Nmap (Network Mapper)",
+      "content": "Es una herramienta de análisis de redes muy utilizada para escanear puertos, descubrir dispositivos conectados y detectar servicios activos. Puede revelar información valiosa sobre qué sistemas están accesibles y qué versiones de software utilizan, lo que puede indicar potenciales vulnerabilidades si están desactualizados."
+    },
+    {
+      "title": "Nessus",
+      "content": "Una de las herramientas de escaneo de vulnerabilidades más conocidas en el sector profesional. Nessus analiza sistemas operativos, servicios y configuraciones para detectar fallos de seguridad conocidos. Proporciona informes detallados con recomendaciones de mitigación, y es especialmente útil para auditorías internas periódicas."
+    },
+    {
+      "title": "OpenVAS",
+      "content": "Es una alternativa de código abierto a herramientas como Nessus. Permite escanear redes en busca de vulnerabilidades y ofrece una base de datos actualizada con miles de firmas. Aunque su configuración puede ser más compleja, es una opción potente para entornos que buscan soluciones sin licencias comerciales."
+    },
+    {
+      "title": "Nikto",
+      "content": "Nikto es un escáner web que analiza servidores HTTP en busca de vulnerabilidades comunes: archivos inseguros, configuraciones incorrectas, versiones obsoletas de software, etc. Es ideal para analizar aplicaciones web de forma rápida y detectar errores básicos de configuración."
+    },
+    {
+      "title": "Wireshark",
+      "content": "Wireshark permite capturar y analizar tráfico de red en tiempo real. Se utiliza para inspeccionar protocolos, detectar conexiones anómalas, estudiar posibles fugas de datos o depurar problemas de conectividad. Es una herramienta clave en el análisis forense de red."
+    },
+    {
+      "title": "Burp Suite",
+      "content": "Burp Suite es una plataforma utilizada principalmente para pruebas de seguridad en aplicaciones web. Incluye un proxy interceptador, un escáner de vulnerabilidades, herramientas para manipular peticiones y analizar respuestas. Es muy utilizada en pentesting profesional para descubrir fallos como inyecciones, XSS, CSRF, etc."
+    },
+    {
+      "title": "Sysinternals Suite",
+      "content": "Conjunto de herramientas avanzadas para análisis de sistemas Windows. Permite revisar procesos, puertos abiertos, actividad del sistema de archivos y más. Es útil para detectar malware, analizar el comportamiento de programas o auditar el estado del sistema operativo."
+    },
+    {
+      "title": "SIEM (Security Information and Event Management)",
+      "content": "Las soluciones SIEM como Splunk, QRadar o Elastic SIEM recogen, correlacionan y analizan grandes volúmenes de eventos de seguridad. Son esenciales en entornos empresariales para la detección temprana de amenazas, gestión de logs y cumplimiento normativo. Permiten visualizar patrones y generar alertas ante incidentes."
+    }
+  ] }
+    ]
+  },
+  {
+    "title": "Arquitectura de seguridad",
+    "content": [
+      { "title": "Seguridad en redes, sistemas y dispositivos",   "content": [
+    {
+      "title": "Seguridad en redes",
+      "content": "Consiste en proteger el tráfico de datos y el acceso a los recursos conectados a una red. Esto implica controlar el flujo entre segmentos, implementar firewalls, monitorizar el tráfico, aplicar políticas de acceso y utilizar tecnologías como VPN, IDS/IPS y listas de control de acceso (ACL). La segmentación de red y la supervisión del tráfico son prácticas esenciales."
+    },
+    {
+      "title": "Seguridad en sistemas",
+      "content": "Se enfoca en proteger servidores, estaciones de trabajo y sistemas operativos. Incluye tareas como aplicar parches, restringir servicios innecesarios, usar antivirus y antimalware, configurar correctamente el sistema operativo, y establecer políticas de contraseñas y bloqueo de cuentas. También se aplican controles de auditoría y autenticación fuerte."
+    },
+    {
+      "title": "Seguridad en dispositivos",
+      "content": "Dispositivos como smartphones, tablets, routers, impresoras y dispositivos IoT también pueden ser vectores de ataque. Se deben asegurar mediante bloqueo físico, cifrado, control de aplicaciones, gestión remota (MDM), y desactivación de funcionalidades innecesarias como puertos USB o Bluetooth. La gestión de inventario y la actualización constante son imprescindibles."
+    }
+  ]},
+      { "title": "Diseño seguro",   "content": [
+    {
+      "title": "Principios del diseño seguro",
+      "content": "Un diseño seguro se basa en reducir la superficie de ataque desde el inicio del desarrollo o implementación de un sistema. Incluye prácticas como el principio de menor privilegio, separación de funciones, defensa en profundidad y validación de entradas. No se trata de parchear luego, sino de construir desde el principio con la seguridad en mente."
+    },
+    {
+      "title": "Modelo Zero Trust",
+      "content": "Este modelo parte de la premisa de que no se debe confiar en ningún usuario o dispositivo por defecto, ni siquiera dentro de la red interna. Cada acceso debe ser verificado y autorizado explícitamente. Se basa en identidad, contexto, microsegmentación y control granular. Es ideal para entornos híbridos o distribuidos."
+    },
+    {
+      "title": "Seguridad en el ciclo de vida del software (SDLC)",
+      "content": "El desarrollo seguro implica integrar prácticas de seguridad en cada fase del ciclo de vida del software: análisis, diseño, codificación, pruebas y mantenimiento. Herramientas como SAST (análisis estático) y DAST (análisis dinámico) ayudan a detectar vulnerabilidades antes de que lleguen a producción."
+    }
+  ] },
+      { "title": "DMZ, segmentación, firewalls, VPNs",   "content": [
+    {
+      "title": "DMZ (zona desmilitarizada)",
+      "content": "Una DMZ es una zona intermedia entre la red interna y el exterior (por ejemplo, internet). Alberga servicios accesibles públicamente como servidores web o de correo. Se usa para aislar estos sistemas y evitar que un atacante que los comprometa tenga acceso directo a la red interna."
+    },
+    {
+      "title": "Segmentación de red",
+      "content": "Consiste en dividir la red en subredes lógicas o físicas para contener amenazas y limitar el movimiento lateral de atacantes. Se implementa con VLANs, subredes IP, ACLs o firewalls internos. Es una técnica clave para proteger sistemas críticos y aplicar políticas diferenciadas según el nivel de seguridad necesario."
+    },
+    {
+      "title": "Firewalls",
+      "content": "Son dispositivos o software que filtran el tráfico entrante y saliente de una red basándose en reglas definidas. Pueden ser firewalls perimetrales, internos, basados en host o de nueva generación (NGFW), que incluyen funciones como inspección profunda de paquetes y control por aplicación. Son el núcleo de la seguridad en red."
+    },
+    {
+      "title": "VPN (Virtual Private Network)",
+      "content": "Una VPN crea un túnel cifrado entre el usuario y la red de destino, garantizando privacidad e integridad del tráfico. Se usan para permitir acceso remoto seguro a la red corporativa o para conectar sucursales de forma segura. Protocolos comunes incluyen IPsec, L2TP y SSL/TLS VPNs."
+    }
+  ] },
+      { "title": "Seguridad en la nube y virtualización",   "content": [
+    {
+      "title": "Seguridad en la nube",
+      "content": "La nube introduce nuevos retos de seguridad debido a la pérdida de control físico sobre la infraestructura. Es esencial definir claramente las responsabilidades compartidas con el proveedor (modelo IaaS, PaaS, SaaS), usar cifrado de datos en tránsito y en reposo, gestionar identidades con MFA, y aplicar políticas de acceso basadas en roles (RBAC)."
+    },
+    {
+      "title": "Gestión de identidades en la nube",
+      "content": "El control de acceso debe adaptarse a un entorno dinámico y distribuido. Se utilizan servicios de identidad federada, inicio de sesión único (SSO), autenticación multifactor (MFA) y políticas de acceso condicional. Un error común es asumir que el proveedor ya lo gestiona todo: el cliente sigue siendo responsable de las cuentas y sus permisos."
+    },
+    {
+      "title": "Seguridad en entornos virtualizados",
+      "content": "Las máquinas virtuales (VMs) comparten recursos físicos, lo que introduce riesgos de aislamiento y escalado de privilegios. Se recomienda separar entornos (producción, pruebas), restringir accesos a consolas de administración (como vSphere), aplicar parches a hipervisores y controlar el tráfico entre VMs mediante firewalls virtuales."
+    },
+    {
+      "title": "Contenedores y microservicios",
+      "content": "Tecnologías como Docker y Kubernetes requieren controles específicos: escaneo de imágenes, control de permisos en contenedores, aislamiento de namespaces y control de acceso a APIs. Aunque ligeros y ágiles, mal configurados pueden abrir brechas serias de seguridad."
+    }
+  ] }
+    ]
+  },
+  {
+    "title": "Operaciones de seguridad",
+    "content": [
+      { "title": "Gestión de identidades y accesos", "content": [
+    {
+      "title": "¿Qué es IAM?",
+      "content": "IAM (Identity and Access Management) es el conjunto de procesos y tecnologías que permiten identificar a los usuarios y controlar qué recursos pueden utilizar. Su objetivo es asegurar que solo las personas correctas, en el momento correcto y con el nivel de acceso adecuado, puedan interactuar con los sistemas."
+    },
+    {
+      "title": "Autenticación vs Autorización",
+      "content": "Autenticación es el proceso de verificar la identidad de un usuario (por ejemplo, con una contraseña o huella dactilar). Autorización es verificar qué puede hacer ese usuario una vez autenticado. Son conceptos diferentes pero complementarios en cualquier sistema seguro."
+    },
+    {
+      "title": "MFA (Autenticación multifactor)",
+      "content": "Consiste en requerir dos o más factores de autenticación: algo que sabes (contraseña), algo que tienes (móvil), y algo que eres (biometría). Añadir MFA reduce drásticamente el riesgo de accesos no autorizados incluso si la contraseña ha sido comprometida."
+    },
+    {
+      "title": "Gestión de privilegios y roles",
+      "content": "Aplicar el principio de menor privilegio significa dar a cada usuario solo los permisos que necesita. Usar control basado en roles (RBAC) facilita la gestión: un rol tiene permisos predefinidos y los usuarios se asignan a roles, no directamente a permisos individuales."
+    },
+    {
+      "title": "Provisionamiento y desprovisionamiento",
+      "content": "El proceso de alta y baja de usuarios debe estar controlado. Cuando una persona entra o sale de una organización, sus cuentas y accesos deben activarse o eliminarse de forma inmediata para evitar cuentas huérfanas o accesos indebidos."
+    }
+  ] },
+      { "title": "Monitoreo de seguridad y registros",   "content": [
+    {
+      "title": "Importancia del monitoreo",
+      "content": "Supervisar la actividad de los sistemas permite detectar comportamientos sospechosos, ataques en curso y errores de configuración. Sin monitoreo, es imposible saber qué está ocurriendo realmente dentro de una red o sistema."
+    },
+    {
+      "title": "Registros (logs)",
+      "content": "Los logs son archivos donde los sistemas registran eventos como inicios de sesión, errores, cambios en la configuración o accesos a archivos. Centralizar los logs permite analizarlos de forma más eficaz y establecer alertas automáticas."
+    },
+    {
+      "title": "SIEM (Security Information and Event Management)",
+      "content": "Un SIEM recoge, analiza y correlaciona eventos de múltiples sistemas en tiempo real. Herramientas como Splunk, QRadar o Elastic permiten detectar patrones anómalos, generar alertas y responder de forma automatizada ante ciertos eventos."
+    },
+    {
+      "title": "Alertas y correlación de eventos",
+      "content": "Configurar alertas permite notificar a los equipos de seguridad ante actividades sospechosas (como múltiples intentos fallidos de acceso). La correlación de eventos permite detectar ataques complejos que involucran múltiples acciones aparentemente aisladas."
+    },
+    {
+      "title": "Retención de registros",
+      "content": "Conservar los registros durante un tiempo adecuado es importante tanto para cumplir normativas como para realizar investigaciones forenses tras un incidente. Los periodos de retención deben definirse en la política de seguridad de la organización."
+    }
+  ]},
+      { "title": "Respuesta ante incidentes",   "content": [
+    {
+      "title": "¿Qué es un incidente de seguridad?",
+      "content": "Un incidente es cualquier evento que compromete la confidencialidad, integridad o disponibilidad de los sistemas o datos. Puede tratarse de un malware, una fuga de información, un ataque externo o un error interno."
+    },
+    {
+      "title": "Fases de la respuesta ante incidentes",
+      "content": "1. **Preparación**: Definir roles, procesos, herramientas y entrenamientos.\n2. **Identificación**: Detectar y confirmar que está ocurriendo un incidente.\n3. **Contención**: Limitar el alcance del daño.\n4. **Erradicación**: Eliminar la causa raíz del problema.\n5. **Recuperación**: Restaurar el funcionamiento normal de los sistemas.\n6. **Lecciones aprendidas**: Analizar el incidente para mejorar los procedimientos."
+    },
+    {
+      "title": "Plan de respuesta ante incidentes (IRP)",
+      "content": "Toda organización debería tener un IRP documentado que defina cómo actuar ante diferentes tipos de incidentes. Debe incluir procedimientos, responsables, canales de comunicación y criterios para escalar el incidente a autoridades si es necesario."
+    },
+    {
+      "title": "Equipos de respuesta (CSIRT)",
+      "content": "Los Computer Security Incident Response Teams (CSIRT) están formados por profesionales que se encargan de gestionar incidentes. Pueden ser internos o externos y su efectividad depende de la preparación, herramientas y comunicación durante el incidente."
+    },
+    {
+      "title": "Reportar incidentes",
+      "content": "Una parte fundamental de la respuesta es la documentación. Todo incidente debe registrarse detalladamente: qué ocurrió, cómo se descubrió, quién estuvo implicado, qué acciones se tomaron y qué impacto tuvo. Esto facilita auditorías y mejora la preparación futura."
+    }
+  ]},
+      { "title": "Backups, recuperación y continuidad",  "content": [
+    {
+      "title": "Importancia de las copias de seguridad",
+      "content": "Los backups son la última línea de defensa frente a pérdida de datos por errores humanos, ataques (como ransomware) o desastres naturales. Sin copias, no hay forma de recuperar la información de forma fiable."
+    },
+    {
+      "title": "Tipos de copias de seguridad",
+      "content": "- **Completa**: copia total de los datos.\n- **Incremental**: copia solo los cambios desde el último backup.\n- **Diferencial**: copia los cambios desde el último backup completo.\nLa elección depende del balance entre espacio, tiempo y velocidad de restauración."
+    },
+    {
+      "title": "Pruebas de restauración",
+      "content": "Tener backups no es suficiente. Es necesario probar regularmente que pueden restaurarse de forma efectiva y rápida. Muchas organizaciones descubren demasiado tarde que sus copias eran incompletas, corruptas o mal configuradas."
+    },
+    {
+      "title": "Planes de recuperación ante desastres (DRP)",
+      "content": "Un Disaster Recovery Plan define cómo restaurar los sistemas críticos tras un evento grave. Incluye procedimientos técnicos, responsables y tiempos máximos de recuperación (RTO y RPO). Debe probarse periódicamente con simulacros."
+    },
+    {
+      "title": "Continuidad del negocio (BCP)",
+      "content": "La continuidad del negocio va más allá de la recuperación técnica. Incluye mantener operaciones esenciales en marcha (comunicación, atención al cliente, cumplimiento legal) mientras se restablecen los sistemas. Es clave para minimizar el impacto económico y reputacional."
+    }
+  ]}
+    ]
+  },
+  {
+    "title": "Gestión y supervisión del programa de seguridad",
+    "content": [
+      { "title": "Políticas, procedimientos y normativas",   "content": [
+    {
+      "title": "Política de seguridad",
+      "content": "Una política de seguridad es un documento formal que define las reglas, expectativas y responsabilidades en materia de protección de la información. Establece el marco general de actuación y es obligatoria para todos los empleados. Debe ser clara, realista y revisarse periódicamente."
+    },
+    {
+      "title": "Procedimientos",
+      "content": "Los procedimientos detallan el paso a paso para cumplir una política. Por ejemplo: cómo se gestiona una cuenta nueva, cómo se reporta un incidente, o cómo se realiza una copia de seguridad. Suelen estar más orientados a los técnicos y equipos de IT."
+    },
+    {
+      "title": "Normativas y marcos de referencia",
+      "content": "Existen estándares y marcos que ayudan a estructurar el programa de seguridad: ISO 27001, NIST, COBIT, entre otros. También hay normativas legales obligatorias según el sector o el país: GDPR en Europa, HIPAA en salud, PCI-DSS en pagos con tarjeta, etc."
+    },
+    {
+      "title": "Importancia de la documentación",
+      "content": "Tener políticas bien documentadas ayuda a garantizar consistencia, facilita auditorías y permite capacitar al personal de forma coherente. Además, demuestra diligencia ante incidentes o inspecciones externas."
+    }
+  ] },
+      { "title": "Gobernanza y cumplimiento",   "content": [
+    {
+      "title": "Gobernanza de seguridad",
+      "content": "La gobernanza es la forma en que una organización estructura, lidera y supervisa su programa de seguridad. Implica definir roles, responsabilidades, recursos, políticas y mecanismos de control. Una buena gobernanza asegura que la seguridad esté alineada con los objetivos del negocio."
+    },
+    {
+      "title": "Cumplimiento normativo",
+      "content": "Cumplir con leyes y normativas es obligatorio en muchos sectores. No hacerlo puede suponer sanciones, pérdida de confianza y consecuencias legales. El cumplimiento incluye mantener registros, realizar controles periódicos y demostrar que se siguen buenas prácticas."
+    },
+    {
+      "title": "Auditorías internas y externas",
+      "content": "Las auditorías permiten evaluar si las políticas y controles están siendo correctamente aplicados. Las internas se realizan dentro de la organización; las externas las realiza un tercero imparcial. Ambas son herramientas clave de mejora continua."
+    },
+    {
+      "title": "Indicadores y métricas de seguridad",
+      "content": "Es necesario medir la eficacia del programa de seguridad. Algunos indicadores comunes son: número de incidentes reportados, tiempos de respuesta, porcentaje de sistemas parcheados, o nivel de formación completada por empleados."
+    }
+  ] },
+      { "title": "Concienciación y formación en seguridad",   "content": [
+    {
+      "title": "Importancia de formar al personal",
+      "content": "La mayoría de los ataques exitosos comienzan con un error humano: hacer clic en un enlace, abrir un archivo malicioso o usar una contraseña débil. Formar a los empleados es tan importante como tener buenas herramientas técnicas."
+    },
+    {
+      "title": "Programas de concienciación",
+      "content": "Estos programas buscan cambiar el comportamiento del personal a través de formación continua, simulaciones de ataques (como phishing), cartelería, recordatorios visuales y mensajes internos. Deben ser prácticos, frecuentes y adaptados al nivel del usuario."
+    },
+    {
+      "title": "Formación por rol",
+      "content": "No todos los empleados necesitan la misma formación. Los desarrolladores deben entender seguridad en el código. El equipo legal debe conocer las implicaciones normativas. Los usuarios finales deben saber identificar riesgos comunes. La formación debe ajustarse al perfil y responsabilidades."
+    },
+    {
+      "title": "Medición de la eficacia",
+      "content": "No basta con impartir cursos: es necesario medir si la formación está funcionando. Esto puede hacerse con test, métricas de simulaciones, encuestas o análisis del comportamiento ante incidentes. Si los usuarios no aplican lo aprendido, hay que reajustar el enfoque."
+    }
+  ] },
+      { "title": "Evaluaciones de riesgos y auditorías",   "content": [
+    {
+      "title": "Evaluación de riesgos",
+      "content": "Es el proceso de identificar los activos críticos, las amenazas y vulnerabilidades que los afectan, y calcular el impacto potencial. Permite priorizar qué proteger primero y dónde enfocar los recursos. Debe realizarse periódicamente y ante cambios significativos."
+    },
+    {
+      "title": "Análisis cualitativo y cuantitativo",
+      "content": "La evaluación puede ser:\n- **Cualitativa**: basada en escalas subjetivas (bajo, medio, alto).\n- **Cuantitativa**: basada en datos numéricos, como el coste de un incidente o la probabilidad estadística.\nAmbos enfoques pueden combinarse para una visión más precisa."
+    },
+    {
+      "title": "Auditorías de seguridad",
+      "content": "Las auditorías verifican que los controles y políticas estén funcionando correctamente. Pueden centrarse en procesos, configuraciones, cumplimiento normativo o prácticas del personal. Sirven tanto para detectar fallos como para demostrar diligencia ante terceros."
+    },
+    {
+      "title": "Planes de acción y mejora continua",
+      "content": "Toda evaluación o auditoría debe generar un plan de acción: qué corregir, en qué plazo y con qué responsables. La seguridad no es un estado final, sino un proceso que debe evolucionar junto a la tecnología y el contexto organizativo."
+    }
+  ]}
+    ]
+  }
+]
